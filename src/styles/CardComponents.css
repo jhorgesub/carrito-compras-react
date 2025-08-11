@@ -1,0 +1,31 @@
+.card {
+    display: flex;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.card-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.card-description {
+    margin: 0 0 10px 0;
+}
+
+.card-price {
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+.btn-comprar {
+    width: 100%;
+}
+
